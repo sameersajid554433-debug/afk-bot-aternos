@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "senha.aternos.me",
-    "port": settings.json,
+    "port": 38928,
     "version": "1.21.11"
   },
   "position": {
