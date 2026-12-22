@@ -6,8 +6,8 @@
     "type": "online"
   },
   "server": {
-    "ip": "senvers.aternos.me",
-    "port": 43267,
+    "ip": "senha.aternos.me",
+    "port": settings.json,
     "version": "1.21.11"
   },
   "position": {
