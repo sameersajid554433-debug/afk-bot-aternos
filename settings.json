@@ -3,11 +3,11 @@
   "bot-account": {
     "username": "DbgamingLive",
     "password": "",
-    "type": "offline"
+    "type": "online"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 25565,
+    "ip": "senha.aternos.me",
+    "port": 38928,
     "version": "1.21.1"
   },
   "position": {
